@@ -4,8 +4,8 @@ Corpus, human judgments, LLM judgments, and evaluation code for the paper
 *"Per-Relation Reliability of LLM-Based Knowledge Graph Extraction: A Verification-First
 Study on Scientific Abstracts"* by Shandong He and Kenji Ono. The paper was
 accepted as a short paper at the CANDAR 2026 WANC workshop (EasyChair #142);
-it was subsequently selected for the WANC Best Paper Award. The award is contingent
-on presenting the paper at the symposium, and the final proceedings version is pending.
+it received the WANC Best Paper Award after being presented at the symposium.
+The final proceedings version is pending.
 
 We extract `(head, relation, tail)` triples from 200 arXiv CS abstracts with two pinned
 GPT-4.1 snapshots under a frozen six-relation schema, and measure reliability per
