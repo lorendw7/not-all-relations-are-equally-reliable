@@ -5,6 +5,7 @@ Corpus, human judgments, LLM judgments, and evaluation code for the paper
 Study on Scientific Abstracts"* by Shandong He and Kenji Ono. The paper was
 accepted as a short paper at the CANDAR 2026 WANC workshop (EasyChair #142);
 it received the WANC Best Paper Award after being presented at the symposium.
+The preprint is on arXiv: [2612.48295](https://arxiv.org/abs/2612.48295).
 The final proceedings version is pending.
 
 We extract `(head, relation, tail)` triples from 200 arXiv CS abstracts with two pinned
@@ -18,6 +19,20 @@ Everything the paper reports is recomputable from what is in this repository. Th
 extraction and judging outputs are committed rather than left to be regenerated,
 because they come from model APIs and a re-run is not guaranteed to return the same
 text.
+
+## Citation
+
+```bibtex
+@misc{he2026perrelation,
+  title         = {Per-Relation Reliability of {LLM}-Based Knowledge Graph Extraction: A Verification-First Study on Scientific Abstracts},
+  author        = {He, Shandong and Ono, Kenji},
+  year          = {2026},
+  eprint        = {2612.48295},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.AI},
+  url           = {https://arxiv.org/abs/2612.48295}
+}
+```
 
 ## Layout
 
